@@ -8,52 +8,62 @@
 <link rel="icon" href="assets/krivetka.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="heart" viewBox="0 0 9 8"><path d="M1 0h2v1h-2zM6 0h2v1h-2zM0 1h4v1h-4zM5 1h4v1h-4zM0 2h9v1h-9zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z" fill="#9b5de5"/><path d="M1 1h1v1H1zM2 0h1v1H2z" fill="#e0c8ff"/></symbol></svg>
+<div class="bg" aria-hidden="true">
+  <div class="strip" id="strip"></div>
+  <div class="shade"></div>
+</div>
 
-<header class="hero">
-  <img class="hero-art" src="assets/hero.jpg" alt="Два кошкомальчика выглядывают из-за края земли в пиксельной ночи">
-  <div class="hero-text">
-    <h1>TikarTech</h1>
-    <p>Делаю моды для Minecraft и программы. Ниже мои проекты.</p>
-  </div>
+<header class="top">
+  <h1 class="outlined">TikarTech</h1>
+  <div class="hearts" aria-hidden="true"><svg class="heart" viewBox="0 0 9 8" shape-rendering="crispEdges"><use href="#heart"/></svg><svg class="heart" viewBox="0 0 9 8" shape-rendering="crispEdges"><use href="#heart"/></svg><svg class="heart" viewBox="0 0 9 8" shape-rendering="crispEdges"><use href="#heart"/></svg><svg class="heart" viewBox="0 0 9 8" shape-rendering="crispEdges"><use href="#heart"/></svg><svg class="heart" viewBox="0 0 9 8" shape-rendering="crispEdges"><use href="#heart"/></svg></div>
+  <nav class="hotbar" aria-label="Проекты">
+    <a class="slot" href="#krivetka" title="KRIVETKA CLIENT" aria-label="KRIVETKA CLIENT"><span class="n">1</span><img src="assets/krivetka.png" alt=""></a>
+    <a class="slot" href="#vivogram" title="VivoGram" aria-label="VivoGram"><span class="n">2</span><img src="assets/vivogram.jpg" alt=""></a>
+    <a class="slot" href="#firefoxpp" title="Firefox++" aria-label="Firefox++"><span class="n">3</span><img src="assets/firefoxpp.png" alt=""></a>
+  </nav>
 </header>
 
 <main>
-  <section class="project" id="krivetka" style="--accent:#ff6b7a">
-    <img class="icon" src="assets/krivetka.png" alt="Иконка KRIVETKA CLIENT — креветка" width="128" height="128">
+  <section class="panel project" id="krivetka" style="--accent:#ff7f8e">
+    <div class="slot big"><img src="assets/krivetka.png" alt="Иконка KRIVETKA CLIENT — креветка"></div>
     <div class="body">
-      <h2>KRIVETKA CLIENT</h2>
-      <p>Мод для Minecraft. Скачать и почитать описание можно на CurseForge.</p>
-      <a class="btn" href="https://www.curseforge.com/minecraft/mc-mods/krivetka-client" target="_blank" rel="noopener">Открыть на CurseForge</a>
+      <h2 class="outlined">KRIVETKA CLIENT</h2>
+      <p class="kind">Мод для Minecraft</p>
+      <p class="desc">Скачать и почитать описание можно на CurseForge.</p>
+      <a class="btn outlined" href="https://www.curseforge.com/minecraft/mc-mods/krivetka-client" target="_blank" rel="noopener">Открыть на CurseForge</a>
     </div>
   </section>
 
-  <section class="project" id="vivogram" style="--accent:#b79cff">
-    <img class="icon wide" src="assets/vivogram-icon.jpg" alt="Иконка VivoGram — два кошкомальчика" width="256" height="106">
+  <section class="panel project" id="vivogram" style="--accent:#c4a8ff">
+    <div class="slot big"><img src="assets/vivogram.jpg" alt="Иконка VivoGram — два кошкомальчика"></div>
     <div class="body">
-      <h2>VivoGram</h2>
-      <p>Мод для Minecraft. Скачать и почитать описание можно на CurseForge.</p>
-      <a class="btn" href="https://www.curseforge.com/minecraft/mc-mods/vivogram" target="_blank" rel="noopener">Открыть на CurseForge</a>
+      <h2 class="outlined">VivoGram</h2>
+      <p class="kind">Клиент Telegram</p>
+      <p class="desc">Исходники и релизы лежат на GitHub.</p>
+      <a class="btn outlined" href="https://github.com/TikarTech/VivoGram" target="_blank" rel="noopener">Открыть на GitHub</a>
     </div>
   </section>
 
-  <section class="project" id="firefoxpp" style="--accent:#ff7a45">
-    <img class="icon" src="assets/firefoxpp.png" alt="Иконка Firefox++ — маска лисы" width="128" height="128">
+  <section class="panel project" id="firefoxpp" style="--accent:#ff9a55">
+    <div class="slot big"><img src="assets/firefoxpp.png" alt="Иконка Firefox++ — маска лисы"></div>
     <div class="body">
-      <h2>Firefox++</h2>
-      <p>Проект с открытым кодом. Исходники и релизы лежат на GitHub.</p>
-      <a class="btn" href="https://github.com/TikarTech/FirefoxPP" target="_blank" rel="noopener">Открыть на GitHub</a>
+      <h2 class="outlined">Firefox++</h2>
+      <p class="kind">Проект с открытым кодом</p>
+      <p class="desc">Исходники и релизы лежат на GitHub.</p>
+      <a class="btn outlined" href="https://github.com/TikarTech/FirefoxPP" target="_blank" rel="noopener">Открыть на GitHub</a>
     </div>
   </section>
 </main>
 
-<footer>
-  <p>TikarTech</p>
-  <a href="https://github.com/TikarTech" target="_blank" rel="noopener">github.com/TikarTech</a>
+<footer class="ground">
+  <a class="outlined" href="https://github.com/TikarTech" target="_blank" rel="noopener">github.com/TikarTech</a>
 </footer>
 
+<script src="main.js"></script>
 </body>
 </html>
